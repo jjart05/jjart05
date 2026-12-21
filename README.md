@@ -10,7 +10,7 @@ IT student in Cebu City building full-stack apps and shipping coursework in publ
 
 [![GitHub followers](https://img.shields.io/github/followers/jjart05?style=for-the-badge&logo=github&label=Follow)](https://github.com/jjart05)
 [![Profile views](https://komarev.com/ghpvc/?username=jjart05&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/jjart05)
-[![Repos](https://img.shields.io/github/repos/jjart05?style=for-the-badge&logo=github&label=public%20repos)](https://github.com/jjart05?tab=repositories)
+[![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjjart05&query=public_repos&label=public%20repos&style=for-the-badge&logo=github&color=2ea44f)](https://github.com/jjart05?tab=repositories)
 
 </div>
 
